@@ -2,6 +2,8 @@
 
 # WCompress
 
+**Versi 0.1.0** (rilis awal)
+
 Gratis, open source (MIT). Perkecil **gambar, PDF, Word/Excel/PowerPoint, ZIP, dan teks** langsung di browser.
 File **tidak diunggah ke mana pun** dan, setelah dibuka sekali, aplikasi bisa dipakai **tanpa internet** (PWA).
 
@@ -84,5 +86,9 @@ npm test        # tes logika inti (Node 20+)
 ```bash
 python3 compress.py
 ```
+
+## Riwayat versi
+
+- **0.1.0** — rilis awal: kompres gambar, PDF, Office, ZIP, dan teks di browser; mode Seimbang/Maksimal/Batas ukuran; PWA offline; Indonesia/English; tema terang/gelap; tampilan responsif.
 
 Lisensi: MIT © 2026 Winarto
