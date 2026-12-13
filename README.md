@@ -2,7 +2,7 @@
 
 # WCompress
 
-**Versi 0.1.0** (rilis awal)
+**Versi 0.1.0** (rilis awal) · **[Coba sekarang → winartop.github.io/WCompress](https://winartop.github.io/WCompress/)**
 
 Gratis, open source (MIT). Perkecil **gambar, PDF, Word/Excel/PowerPoint, ZIP, dan teks** langsung di browser.
 File **tidak diunggah ke mana pun** dan, setelah dibuka sekali, aplikasi bisa dipakai **tanpa internet** (PWA).
