@@ -41,6 +41,29 @@ Buka situs (GitHub Pages repo ini), lalu ikuti dua langkah: **1. Pilih hasil yan
 
 Jujur soal hasil: file yang sudah terkompresi (MP3, MP4, ZIP berisi file terkompresi) atau PDF/Office yang isinya hanya teks hampir tidak bisa diperkecil. Aplikasi akan mengatakannya dan memakai file asli.
 
+## FAQ
+
+**Apakah WCompress gratis?**
+Ya, **gratis sepenuhnya**: tanpa biaya, tanpa akun, tanpa iklan, dan tanpa batas jumlah file. Kodenya open source dengan lisensi [MIT](LICENSE), jadi boleh dipelajari dan digunakan siapa saja.
+
+**Apakah file saya diunggah ke server?**
+Tidak. Semua proses terjadi di browser pada perangkat Anda, jadi aman untuk dokumen pribadi seperti KTP atau ijazah.
+
+**Bisa dipakai tanpa internet?**
+Bisa. Buka situsnya sekali saat online, lalu aplikasi tersimpan di perangkat dan tetap jalan saat offline.
+
+**Kenapa hasilnya tidak mengecil atau belum mencapai target?**
+File yang sudah terkompresi (misalnya PDF berisi teks saja atau gambar yang sudah kecil) hampir tidak punya ruang untuk diperkecil. Coba mode **Maksimal** atau naikkan batasnya.
+
+**Ada batas ukuran file?**
+Maksimal 200 MB per file. File yang sangat besar bisa membuat browser terasa lambat, terutama di HP.
+
+**Bagaimana memasangnya sebagai aplikasi?**
+Di Chrome atau Edge (komputer), klik **Pasang aplikasi**. Di Android, menu ⋮ lalu **Instal aplikasi**. Di iPhone/iPad, buka di Safari, ketuk Bagikan lalu **Tambah ke Layar Utama**.
+
+**PDF saya terkunci password.**
+PDF yang terkunci tidak bisa diproses. Buka kuncinya dulu, lalu coba lagi.
+
 ## Struktur proyek
 
 ```
